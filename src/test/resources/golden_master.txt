@@ -1,0 +1,210 @@
+-------- day 0 --------
+baguette, 5, 10
+Comté, 5, 10
+Pass VIP Concert, 15, 20
+Pass VIP Concert, 10, 20
+Pass VIP Concert, 5, 20
+Kryptonite, 0, 80
+-------- day 1 --------
+baguette, 4, 9
+Comté, 4, 11
+Pass VIP Concert, 14, 21
+Pass VIP Concert, 9, 22
+Pass VIP Concert, 4, 23
+Kryptonite, 0, 80
+-------- day 2 --------
+baguette, 3, 8
+Comté, 3, 12
+Pass VIP Concert, 13, 22
+Pass VIP Concert, 8, 24
+Pass VIP Concert, 3, 26
+Kryptonite, 0, 80
+-------- day 3 --------
+baguette, 2, 7
+Comté, 2, 13
+Pass VIP Concert, 12, 23
+Pass VIP Concert, 7, 26
+Pass VIP Concert, 2, 29
+Kryptonite, 0, 80
+-------- day 4 --------
+baguette, 1, 6
+Comté, 1, 14
+Pass VIP Concert, 11, 24
+Pass VIP Concert, 6, 28
+Pass VIP Concert, 1, 32
+Kryptonite, 0, 80
+-------- day 5 --------
+baguette, 0, 5
+Comté, 0, 15
+Pass VIP Concert, 10, 25
+Pass VIP Concert, 5, 30
+Pass VIP Concert, 0, 35
+Kryptonite, 0, 80
+-------- day 6 --------
+baguette, -1, 3
+Comté, -1, 17
+Pass VIP Concert, 9, 27
+Pass VIP Concert, 4, 33
+Pass VIP Concert, -1, 0
+Kryptonite, 0, 80
+-------- day 7 --------
+baguette, -2, 1
+Comté, -2, 19
+Pass VIP Concert, 8, 29
+Pass VIP Concert, 3, 36
+Pass VIP Concert, -2, 0
+Kryptonite, 0, 80
+-------- day 8 --------
+baguette, -3, 0
+Comté, -3, 21
+Pass VIP Concert, 7, 31
+Pass VIP Concert, 2, 39
+Pass VIP Concert, -3, 0
+Kryptonite, 0, 80
+-------- day 9 --------
+baguette, -4, 0
+Comté, -4, 23
+Pass VIP Concert, 6, 33
+Pass VIP Concert, 1, 42
+Pass VIP Concert, -4, 0
+Kryptonite, 0, 80
+-------- day 10 --------
+baguette, -5, 0
+Comté, -5, 25
+Pass VIP Concert, 5, 35
+Pass VIP Concert, 0, 45
+Pass VIP Concert, -5, 0
+Kryptonite, 0, 80
+-------- day 11 --------
+baguette, -6, 0
+Comté, -6, 27
+Pass VIP Concert, 4, 38
+Pass VIP Concert, -1, 0
+Pass VIP Concert, -6, 0
+Kryptonite, 0, 80
+-------- day 12 --------
+baguette, -7, 0
+Comté, -7, 29
+Pass VIP Concert, 3, 41
+Pass VIP Concert, -2, 0
+Pass VIP Concert, -7, 0
+Kryptonite, 0, 80
+-------- day 13 --------
+baguette, -8, 0
+Comté, -8, 31
+Pass VIP Concert, 2, 44
+Pass VIP Concert, -3, 0
+Pass VIP Concert, -8, 0
+Kryptonite, 0, 80
+-------- day 14 --------
+baguette, -9, 0
+Comté, -9, 33
+Pass VIP Concert, 1, 47
+Pass VIP Concert, -4, 0
+Pass VIP Concert, -9, 0
+Kryptonite, 0, 80
+-------- day 15 --------
+baguette, -10, 0
+Comté, -10, 35
+Pass VIP Concert, 0, 50
+Pass VIP Concert, -5, 0
+Pass VIP Concert, -10, 0
+Kryptonite, 0, 80
+-------- day 16 --------
+baguette, -11, 0
+Comté, -11, 37
+Pass VIP Concert, -1, 0
+Pass VIP Concert, -6, 0
+Pass VIP Concert, -11, 0
+Kryptonite, 0, 80
+-------- day 17 --------
+baguette, -12, 0
+Comté, -12, 39
+Pass VIP Concert, -2, 0
+Pass VIP Concert, -7, 0
+Pass VIP Concert, -12, 0
+Kryptonite, 0, 80
+-------- day 18 --------
+baguette, -13, 0
+Comté, -13, 41
+Pass VIP Concert, -3, 0
+Pass VIP Concert, -8, 0
+Pass VIP Concert, -13, 0
+Kryptonite, 0, 80
+-------- day 19 --------
+baguette, -14, 0
+Comté, -14, 43
+Pass VIP Concert, -4, 0
+Pass VIP Concert, -9, 0
+Pass VIP Concert, -14, 0
+Kryptonite, 0, 80
+-------- day 20 --------
+baguette, -15, 0
+Comté, -15, 45
+Pass VIP Concert, -5, 0
+Pass VIP Concert, -10, 0
+Pass VIP Concert, -15, 0
+Kryptonite, 0, 80
+-------- day 21 --------
+baguette, -16, 0
+Comté, -16, 47
+Pass VIP Concert, -6, 0
+Pass VIP Concert, -11, 0
+Pass VIP Concert, -16, 0
+Kryptonite, 0, 80
+-------- day 22 --------
+baguette, -17, 0
+Comté, -17, 49
+Pass VIP Concert, -7, 0
+Pass VIP Concert, -12, 0
+Pass VIP Concert, -17, 0
+Kryptonite, 0, 80
+-------- day 23 --------
+baguette, -18, 0
+Comté, -18, 50
+Pass VIP Concert, -8, 0
+Pass VIP Concert, -13, 0
+Pass VIP Concert, -18, 0
+Kryptonite, 0, 80
+-------- day 24 --------
+baguette, -19, 0
+Comté, -19, 50
+Pass VIP Concert, -9, 0
+Pass VIP Concert, -14, 0
+Pass VIP Concert, -19, 0
+Kryptonite, 0, 80
+-------- day 25 --------
+baguette, -20, 0
+Comté, -20, 50
+Pass VIP Concert, -10, 0
+Pass VIP Concert, -15, 0
+Pass VIP Concert, -20, 0
+Kryptonite, 0, 80
+-------- day 26 --------
+baguette, -21, 0
+Comté, -21, 50
+Pass VIP Concert, -11, 0
+Pass VIP Concert, -16, 0
+Pass VIP Concert, -21, 0
+Kryptonite, 0, 80
+-------- day 27 --------
+baguette, -22, 0
+Comté, -22, 50
+Pass VIP Concert, -12, 0
+Pass VIP Concert, -17, 0
+Pass VIP Concert, -22, 0
+Kryptonite, 0, 80
+-------- day 28 --------
+baguette, -23, 0
+Comté, -23, 50
+Pass VIP Concert, -13, 0
+Pass VIP Concert, -18, 0
+Pass VIP Concert, -23, 0
+Kryptonite, 0, 80
+-------- day 29 --------
+baguette, -24, 0
+Comté, -24, 50
+Pass VIP Concert, -14, 0
+Pass VIP Concert, -19, 0
+Pass VIP Concert, -24, 0
+Kryptonite, 0, 80
